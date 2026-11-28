@@ -227,3 +227,17 @@ Mantengo [**23 repositorios Docker públicos**](https://hub.docker.com/u/anderso
 "El ingeniero de redes que solo puede configurar dispositivos mediante CLI aún no está obsoleto, pero podría estarlo dentro de una década."
 
 </div>
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Perfil técnico personal, certificaciones, proyectos y trabajo público de Anderson Martinez Virviescas.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*

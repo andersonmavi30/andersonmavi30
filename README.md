@@ -226,3 +226,17 @@ I maintain [**23 public Docker repositories**](https://hub.docker.com/u/anderson
 "The network engineer who can only configure devices through a CLI is not obsolete yet — but they will be within a decade."
 
 </div>
+
+
+---
+
+## 🧭 Current repository scope
+
+Personal technical profile, certifications, projects and public work by Anderson Martinez Virviescas.
+
+This README is kept aligned with the repository’s current implementation and documentation structure. Contributions, experiments and improvements should preserve reproducibility, security and clear operational intent.
+
+## ✍️ Author
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
